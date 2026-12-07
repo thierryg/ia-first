@@ -1,0 +1,6 @@
+# Build intermediates (slides/build-slides.sh)
+slides/build/
+*.pdf.tmp.*
+.DS_Store
+*~
+*.swp

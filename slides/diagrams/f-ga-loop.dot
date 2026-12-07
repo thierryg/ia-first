@@ -1,0 +1,20 @@
+digraph ga {
+  rankdir=TB; bgcolor="transparent";
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12,
+        color="#1f3a5f", fillcolor="#e8eef6", penwidth=1.4];
+  edge [color="#1f3a5f", fontname="DejaVu Sans", fontsize=10];
+
+  init  [label="Genesis\n(random initial population)", fillcolor="#d7e3f4"];
+  eval  [label="Evaluation\n(fitness / cost function)"];
+  test  [label="Optimal?", shape=diamond, fillcolor="#fff3cd", color="#9a7d0a"];
+  done  [label="Result\n(best individual)", fillcolor="#d5f0dd", color="#1e7e34"];
+  sel   [label="Selection\n(fittest individuals)"];
+  cross [label="Crossover\n(recombine parents)"];
+  mut   [label="Mutation\n(random alteration)"];
+
+  init -> eval -> test;
+  test -> done [label="yes", color="#1e7e34"];
+  test -> sel  [label="no"];
+  sel -> cross -> mut;
+  mut -> eval [label="next generation", constraint=false, style=dashed];
+}

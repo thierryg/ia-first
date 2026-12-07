@@ -1,0 +1,4 @@
+digraph { rankdir=LR; bgcolor="transparent"; node[shape=box style="rounded,filled" fontname="DejaVu Sans" fillcolor="#eef2ff" color="#334155"];
+  a[label="Agents"]; m[label="MCP /\nprotocols"]; r[label="RAG"]; p[label="Prompting"]; g[label="LLMs &\nGen AI"]; l[label="ML / MLOps"]; s[label="Security"]; b[label="Books"];
+  a->m->r->p->g->l->s->b [color="#94a3b8"];
+}
